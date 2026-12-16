@@ -13,7 +13,6 @@ Gem::Specification.new do |s|
   s.license = 'MIT'
 
   s.files = Dir[File.join('lib', '**', '*')]
-  s.test_files = Dir[File.join('spec', '**', '*')]
 
   s.homepage = 'https://github.com/Gusto/rack-security-middleware'
   s.require_paths = ['lib']
